@@ -24,6 +24,17 @@ My interests lie at the intersection of mathematical modeling, business strategy
 - 🔬 Research interests: optimization, applied AI, econometrics, game theory and public policy
 - 🤝 Open to research collaborations and interdisciplinary projects
 
+## ✦ Research at a glance
+
+<div align="center">
+
+| **Decision Science** | **Applied AI** | **Business Intelligence** |
+| :---: | :---: | :---: |
+| Optimization · Game theory | Agentic workflows · ML | Marketing · Operations |
+| Mathematical modeling | Evidence-driven automation | Econometrics · Strategy |
+
+</div>
+
 ## 🚀 Featured projects
 
 | Project | Focus | Explore |
@@ -44,6 +55,16 @@ My interests lie at the intersection of mathematical modeling, business strategy
 - [Finance Projects](https://github.com/sayakdoms/FinanceProjects)
 
 </details>
+
+## 📐 Selected project benchmarks
+
+| Research system | Demonstrated scope |
+| :--- | :--- |
+| **SupplyChainX** | 15 candidate warehouses, 50 demand zones and 750 transport lanes; 100% demand fulfillment in the benchmark scenario |
+| **PharmaIntelAI** | Multi-company research, structured evidence extraction, historical comparisons and interactive analytics |
+| **JoSAA Matching Lab** | Interactive exploration of admission allocation and matching mechanisms |
+
+> Benchmarks describe specific project experiments, not independently validated commercial outcomes.
 
 ## 🧰 Technical arsenal
 
@@ -71,6 +92,15 @@ My interests lie at the intersection of mathematical modeling, business strategy
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite)
 ![Excel VBA](https://img.shields.io/badge/Excel%20%26%20VBA-217346?style=flat-square)
 
+### Machine learning, marketing & business analytics
+
+![Regression](https://img.shields.io/badge/Regression-234E70?style=flat-square)
+![Clustering](https://img.shields.io/badge/K--Means-168AAD?style=flat-square)
+![Forecasting](https://img.shields.io/badge/Forecasting-385E85?style=flat-square)
+![Marketing analytics](https://img.shields.io/badge/Marketing_Analytics-7B61A8?style=flat-square)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
+![Power BI](https://img.shields.io/badge/Business_Intelligence-217346?style=flat-square)
+
 ### Development environment
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,ubuntu,anaconda&theme=dark" alt="Git, GitHub, VS Code, Linux, Ubuntu, Anaconda"/>
@@ -83,7 +113,24 @@ My interests lie at the intersection of mathematical modeling, business strategy
 - Mean-field games and intelligent energy systems
 - Macroeconometric modeling and forecasting
 
+## 🧪 Research in progress
+
+| Direction | Research question |
+| :--- | :--- |
+| **GridSteer** | How can mean-field modeling and incentive design coordinate distributed energy systems? |
+| **AgroIntel — proposed** | How can data-driven market intelligence support agricultural value chains and regional decision-making? |
+| **Incentives & measurement** | How can decision systems remain robust when performance indicators become targets? |
+
+## 📚 Research & publications
+
+- **SERBIATRIB ’25:** Research on biodegradable castor oil-based terpolymer additives for lubricant low-temperature flow properties.
+
 ## 🎓 Education & selected learning credentials
+
+![IIT Roorkee](https://img.shields.io/badge/IIT_Roorkee-MBA-234E70?style=for-the-badge)
+![HarvardX](https://img.shields.io/badge/HarvardX-Leadership-A51C30?style=for-the-badge)
+![Google](https://img.shields.io/badge/Google-Data_Analytics-4285F4?style=for-the-badge&logo=google&logoColor=white)
+
 
 - Indian Institute of Technology Roorkee — MBA
 - Jalpaiguri Government Engineering College — B.Tech
