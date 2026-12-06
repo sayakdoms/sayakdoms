@@ -138,6 +138,11 @@ My interests lie at the intersection of mathematical modeling, business strategy
 - HarvardX — Exercising Leadership: Foundational Principles
 - Google — Professional certificate learning in data analytics
 - Deliberate Academy — [Implementing an AI Management System (Specialist Credential)](https://deliberateacademy.com/verify/DA-2026-PLYFW5N7YEW2VCQO) · ISO/IEC 42001 framework awareness and audit readiness · December 2026
+
+<a href="https://deliberateacademy.com/verify/DA-2026-PLYFW5N7YEW2VCQO"><img src="assets/ai-governance-credential.svg" alt="Deliberate Academy AI Management System Implementation specialist credential — verify certificate" width="460"/></a>
+
+<sub>Course completion credential · Custom portfolio emblem</sub>
+
 - Project management coursework and professional learning
 
 ## 📈 GitHub activity
