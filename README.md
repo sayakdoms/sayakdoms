@@ -130,12 +130,14 @@ My interests lie at the intersection of mathematical modeling, business strategy
 ![IIT Roorkee](https://img.shields.io/badge/IIT_Roorkee-MBA-234E70?style=for-the-badge)
 ![HarvardX](https://img.shields.io/badge/HarvardX-Leadership-A51C30?style=for-the-badge)
 ![Google](https://img.shields.io/badge/Google-Data_Analytics-4285F4?style=for-the-badge&logo=google&logoColor=white)
+[![Deliberate Academy — AI Management System Implementation](https://img.shields.io/badge/ISO%2FIEC_42001-AI_Governance-176B53?style=for-the-badge&logo=checkmarx&logoColor=white)](https://deliberateacademy.com/verify/DA-2026-PLYFW5N7YEW2VCQO)
 
 
 - Indian Institute of Technology Roorkee — MBA
 - Jalpaiguri Government Engineering College — B.Tech
 - HarvardX — Exercising Leadership: Foundational Principles
 - Google — Professional certificate learning in data analytics
+- Deliberate Academy — [Implementing an AI Management System (Specialist Credential)](https://deliberateacademy.com/verify/DA-2026-PLYFW5N7YEW2VCQO) · ISO/IEC 42001 framework awareness and audit readiness · December 2026
 - Project management coursework and professional learning
 
 ## 📈 GitHub activity
